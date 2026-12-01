@@ -1,0 +1,3 @@
+[submodule "skills/claude-dev-suite"]
+	path = skills/claude-dev-suite
+	url = https://github.com/RandyMcMillan/claude-dev-suite.git
